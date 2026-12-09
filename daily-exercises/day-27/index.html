@@ -1,18 +1,31 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Day 27 — incomplete starter</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <header><h1>Day 27 — TODO: your own title</h1></header>
-  <main>
-    <p>Incomplete starter. Follow this folder's README and complete its test record.</p>
-    <!-- TODO: build the required semantic content and accessible controls/results. -->
-  </main>
-  <footer><p><a href="../index.html">Back to daily exercises</a></p></footer>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Community Learning Hub</title>
+    <link rel="stylesheet" href="style.css">
+    
+  </head>
+  <body>
+    <header class="page-header">
+      <p class="eyebrow">Community Learning Hub</p>
+      <h1>Render a list of activities</h1>
+      <p>Keep the list in an array, then build the visible items from that data.</p>
+    </header>
+    <main>
+      <button type="button" id="add-activity">Add Activity</button>
+
+      <section class="card" aria-labelledby="activities-title">
+        <h2 id="activities-title">Activities to explore</h2>
+        <p id="result-status" aria-live="polite"></p>
+        <ul id="activity-list"></ul>
+      </section>
+    </main>
+    <footer>
+      <p>All activities, names and locations are fictional classroom content.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
 </html>
