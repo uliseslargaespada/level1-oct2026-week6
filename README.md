@@ -18,11 +18,11 @@ This starter is intentionally incomplete. Replace TODOs with your own work and a
 
 ## Assignment 1 — daily exercises, 5 points total
 
-- [Day 26 — form input and feedback](daily-exercises/day-24/README.md)
-- [Day 27 — arrays and DOM lists](daily-exercises/day-25/README.md)
-- [Day 28 — objects and reusable rendering](daily-exercises/day-26/README.md)
-- [Day 29 — title search](daily-exercises/day-27/README.md)
-- [Day 30 — regression and repository review](daily-exercises/day-28/README.md)
+- [Day 26 — form input and feedback](daily-exercises/day-26/README.md)
+- [Day 27 — arrays and DOM lists](daily-exercises/day-27/README.md)
+- [Day 28 — objects and reusable rendering](daily-exercises/day-28/README.md)
+- [Day 29 — title search](daily-exercises/day-29/README.md)
+- [Day 30 — regression and repository review](daily-exercises/day-30/README.md)
 
 Days 26–29 each have their own browser page. Day 30 reviews Day 29 and has no duplicate app. Each day earns up to 1 point for its own code/notes/testing or workflow evidence.
 
