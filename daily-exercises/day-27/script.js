@@ -34,7 +34,7 @@ renderTitles(activityTitles);
 
 // HandleAddActivity function
 function handleAddActivity() {
-  const newActivity = "New Activity fixed";
+  const newActivity = prompt("Give us your activity");
 
   activityTitles.push(newActivity);
 
